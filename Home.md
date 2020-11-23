@@ -14,7 +14,7 @@ We pre-make two maps, encoded and stored as xml file. Each map consists of eight
 
 Each turn, player can move their unit to fight against enemies or capture buildings. The function calculating move cost to player chosen destination used a greedy algorithm, which cannot promise a lowest cost but performs well enough in such small scale game. 
 
-The user interface(UI) is based on the _Game Boy Advance(GBA)_, which has four direction key and button "A" and "B". When cursor is on a workshop, "A" open the building unit menu; When cursor is on a unit, "A" shows its move range if moveable, "B" shows available attack targets(if fire-able). To move or attack, move the cursor onto target and press "A", or cancel by press "B".![Screen_Shot_2019-05-22_at_11.49.51](uploads/3830d8660acd21cbc3bfe22b9c6296ee/Screen_Shot_2019-05-22_at_11.49.51.png)![](https://github.com/u6684258/android_advanced_war/blob/main/Screen%20Shot%202020-11-23%20at%2017.34.57.png)
+The user interface(UI) is based on the _Game Boy Advance(GBA)_, which has four direction key and button "A" and "B". When cursor is on a workshop, "A" open the building unit menu; When cursor is on a unit, "A" shows its move range if moveable, "B" shows available attack targets(if fire-able). To move or attack, move the cursor onto target and press "A", or cancel by press "B".![](https://github.com/u6684258/android_advanced_war/blob/main/Screen%20Shot%202020-11-23%20at%2017.34.57.png)
 
 ## statement of originality
 + [s o o](soo)
